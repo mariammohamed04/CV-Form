@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CV Form</title>
+</head>
+<body>
+
+  <h2>CV Submission Form</h2>
+
+  <form method="POST" action="/submit">
+
+    <!-- Person info -->
+    <input name="fName" placeholder="First Name" required /><br><br>
+    <input name="lName" placeholder="Last Name" required /><br><br>
+    <input name="email" placeholder="Email" required /><br><br>
+
+    <input name="address" placeholder="Address" /><br><br>
+    <input name="city" placeholder="City" /><br><br>
+    <input name="country" placeholder="Country" /><br><br>
+
+    <!-- Related tables -->
+<h3>Projects</h3>
+<input name="project" placeholder="Project A, Project B, Project C"><br><br>
+
+<h3>Courses</h3>
+<input name="course" placeholder="Course 1, Course 2"><br><br>
+
+<h3>Languages</h3>
+<input name="language" placeholder="English, Arabic, French"><br><br>
+
+<h3>Hobbies</h3>
+<input name="hobby" placeholder="Reading, Football"><br><br>
+
+<h3>Trainings</h3>
+<input name="training" placeholder="AI Course, Web Dev"><br><br>
+
+    <button type="submit">Save CV</button>
+
+  </form>
+
+</body>
+</html>
